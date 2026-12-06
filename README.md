@@ -47,9 +47,11 @@
 <div align="center">
 
 [![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=yoodh0801&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yoodh0801&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=yoodh0801&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+[![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yoodh0801&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+
 
 </div>
 
