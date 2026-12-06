@@ -1,7 +1,11 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hello%2C+I+am+yoodh0801!;Game+Developer+%7C+Unity+%26+C%23+Specialist" alt="Typing SVG" />
-</div>
 
+# 👋 Hello, I'm yoodh0801!
+### 🎮 Game Developer | Unity & C# Specialist
+
+*게임의 재미와 탄탄한 아키텍처를 설계하는 유니티 개발자입니다.*
+
+</div>
 
 ### 🎮 게임의 재미와 탄탄한 아키텍처를 설계하는 유니티 개발자입니다.
 
