@@ -4,14 +4,11 @@
 ### 🎮 Game Developer | Unity & C# Specialist
 
 *게임의 재미와 탄탄한 아키텍처를 설계하는 유니티 개발자입니다.*
-
-</div>
-
-### 🎮 게임의 재미와 탄탄한 아키텍처를 설계하는 유니티 개발자입니다.
-
 ![Profile Views](https://komarev.com/ghpvc/?username=yoodh0801&label=VISITS&color=1e293b&style=flat)
 
 </div>
+
+
 
 ---
 
