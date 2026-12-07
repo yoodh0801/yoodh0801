@@ -60,7 +60,7 @@
 ### 📌 Featured Projects (대표 프로젝트)
 > 추후 포트폴리오로 보여줄 대표 리포지토리가 생기면 아래 카드를 활성화해 보세요!
 
-[![Dev-Docs](https://img.shields.io/badge/Dev--Docs-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yoodh0801/dev-docs) - 개발 문서 모음
+- [![Dev-Docs](https://img.shields.io/badge/Dev--Docs-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yoodh0801/dev-docs)
 
 <!-- 
 <div align="center">
