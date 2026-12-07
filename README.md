@@ -62,8 +62,8 @@
 
 <!-- 
 <div align="center">
-  <a href="https://github.com/yoodh0801/프로젝트명1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yoodh0801&repo=프로젝트명1&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/yoodh0801/dev-docs">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yoodh0801&repo=dev-docs&theme=tokyonight&hide_border=true" />
   </a>
   <a href="https://github.com/yoodh0801/프로젝트명2">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=yoodh0801&repo=프로젝트명2&theme=tokyonight&hide_border=true" />
